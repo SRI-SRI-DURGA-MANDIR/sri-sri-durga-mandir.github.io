@@ -1,16 +1,9 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
         <loc>https://sri-sri-durga-mandir.github.io/website/</loc>
-    </url>
-
-    <url>
-        <loc>https://sri-sri-durga-mandir.github.io/website/mantra/</loc>
-    </url>
-
-    <url>
-        <loc>https://sri-sri-durga-mandir.github.io/website/gallery/</loc>
     </url>
 
     <url>
@@ -22,6 +15,10 @@
     </url>
 
     <url>
+        <loc>https://sri-sri-durga-mandir.github.io/website/gallery/</loc>
+    </url>
+
+    <url>
         <loc>https://sri-sri-durga-mandir.github.io/website/video/</loc>
     </url>
 
@@ -29,5 +26,8 @@
         <loc>https://sri-sri-durga-mandir.github.io/website/tribute/</loc>
     </url>
 
-</urlset>
+    <url>
+        <loc>https://sri-sri-durga-mandir.github.io/website/mantra/</loc>
+    </url>
 
+</urlset>
