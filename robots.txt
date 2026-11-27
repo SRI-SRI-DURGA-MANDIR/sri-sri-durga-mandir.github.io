@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sri-sri-durga-mandir.github.io/website/sitemap.xml
